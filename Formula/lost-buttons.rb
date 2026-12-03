@@ -1,7 +1,7 @@
 class LostButtons < Formula
   desc "Your mouse's side buttons, back on macOS"
   homepage "https://github.com/saaquiblabs/lost-buttons"
-  url "https://github.com/saaquiblabs/lost-buttons/archive/refs/tags/v0.4.4.tar.gz"
+  url "https://github.com/saaquiblabs/lost-buttons/releases/download/v0.4.4/lost-buttons-0.4.4.tar.gz"
   sha256 "22e30a5c9155b80924023889992da28dbb9659a4b1e10c7be446fdbec3487173"
   license "MIT"
 
