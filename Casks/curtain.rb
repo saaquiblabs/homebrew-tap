@@ -1,6 +1,6 @@
 cask "curtain" do
-  version "0.5.2"
-  sha256 "2260ef7513d8052df43c09485b3920e3d49a404d8cbe8872c6476597a3fe16a9"
+  version "0.5.3"
+  sha256 "fcf093372158c594918934dbb124b99e34406646f106f8c53b986a8322f26033"
 
   url "https://github.com/saaquiblabs/curtain/releases/download/v#{version}/curtain-#{version}.tar.gz"
   name "Curtain"
